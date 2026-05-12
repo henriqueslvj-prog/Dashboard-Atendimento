@@ -43,7 +43,7 @@ export default function App() {
       try {
         // TROQUE PELO ID DA SUA PLANILHA
         const response = await fetch(
-          'https://opensheet.elk.sh/SUA_PLANILHA_ID/Sheet1'
+          'https://opensheet.elk.sh/1OBWFWjUomV4zN3cdy2lv8zCp3f_sjIEl_dIK7sN3qS8/Sheet1'
         );
 
         if (!response.ok) {
